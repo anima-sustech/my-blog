@@ -9,7 +9,7 @@ configuration:
     provider: plausible
   locale: en-US
   # 部署到 GitHub Pages 前请改成你的实际域名，例如 username.github.io 或 username.github.io/blog
-  baseUrl: username.github.io
+  baseUrl: anima-sustech.github.io/my-blog
   ignorePatterns:
     - private
     - templates
@@ -207,7 +207,7 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/username
+        GitHub: https://github.com/anima-sustech
     layout:
       position: footer
       priority: 50
